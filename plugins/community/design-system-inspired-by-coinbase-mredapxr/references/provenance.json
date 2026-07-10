@@ -1,0 +1,26 @@
+{
+  "candidateId": "1154fd03-b860-40c2-b2aa-383150c661b7",
+  "projectId": "brand-design-system-inspired-by-coinbase-298496",
+  "runId": "a683e650-adb1-4511-b18f-6fb077c6ff70",
+  "conversationId": "6f66c2b0-9e54-41a2-8e57-288ff5768432",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md after a successful run.",
+    "detectedAt": 1783651873656
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 4553,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 2266,
+      "copied": true
+    }
+  ]
+}
